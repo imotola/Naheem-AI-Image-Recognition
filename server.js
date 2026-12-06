@@ -2,6 +2,15 @@
 const express = require("express");
 const cors = require("cors");
 const multer = require("multer");
+const nodeUtil = require("util");
+
+if (typeof nodeUtil.isNullOrUndefined !== "function") {
+    nodeUtil.isNullOrUndefined = (v) => v === null || v === undefined;
+}
+
+if (typeof nodeUtil.isArray !== "function") {
+    nodeUtil.isArray = Array.isArray;
+}
 const tf = require("@tensorflow/tfjs-node");
 const mobilenet = require("@tensorflow-models/mobilenet");
 
