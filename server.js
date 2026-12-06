@@ -38,9 +38,7 @@ async function startServer() {
         console.log("MobileNet AI loaded successfully!");
         console.log("THIS IS THE CORRECT SERVER FILE");
 
-        app.listen(PORT, "0.0.0.0", () => {
-            console.log(`Server running at http://localhost:${PORT}`);
-        });
+        
 
     } catch (error) {
         console.log("ACTUAL IMAGE ERROR:", error);
