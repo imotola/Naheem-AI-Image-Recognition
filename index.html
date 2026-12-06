@@ -233,7 +233,7 @@
     formData.append("image", imageInput.files[0]);
 
     try {
-        const response = await fetch("http://localhost:5000/recognize", {
+        const response = await fetch("https://naheem-ai-image-recognition-3.onrender.com/recognize", {
     method: "POST",
     body: formData
 });
